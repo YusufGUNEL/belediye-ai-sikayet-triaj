@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+build/
+dist/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+
+# Test / pytest
+.pytest_cache/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code
+.claude/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Project artifacts (üretilen veriler ve modeller)
+data/raw/*.csv
+data/processed/*.csv
+models/saved/*.joblib
+models/saved/*.pkl
+evaluation/*.png
+evaluation/*.json
+
+# Loglar
+*.log
+logs/
+
+# Geçici dosyalar
+*.tmp
+*.bak
+*~

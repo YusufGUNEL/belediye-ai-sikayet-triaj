@@ -1,0 +1,1 @@
+# BelediyeAI - src paketi
